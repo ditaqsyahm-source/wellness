@@ -1,9 +1,9 @@
 {
   "channel": "@ditawellness",
-  "active_day": 29,
-  "next_day": 30,
+  "active_day": 30,
+  "next_day": 31,
   "total_published": 3,
-  "last_updated": "2026-11-28T03:46:34.372Z",
+  "last_updated": "2026-11-29T02:51:54.295Z",
   "pipeline_status": {
     "day_001": "PUBLISHED",
     "day_002": "PUBLISHED",
@@ -33,7 +33,8 @@
     "day_026": "PUBLISHED",
     "day_027": "PUBLISHED",
     "day_028": "PUBLISHED",
-    "day_029": "PUBLISHED"
+    "day_029": "PUBLISHED",
+    "day_030": "PUBLISHED"
   },
   "day_001_receipt": {
     "title": "Rahasia Bangun Segar Tanpa Brain Fog: Protokol Foton Pagi ☀️🌿 #Shorts",
