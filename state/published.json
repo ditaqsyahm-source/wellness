@@ -3008,5 +3008,102 @@
         }
       }
     }
+  },
+  {
+    "day": 31,
+    "published_at": "2026-11-29T05:13:28.707991",
+    "video": "dita_wellness_day_031_compressed.mp4",
+    "results": {
+      "youtube": {
+        "platform": "youtube",
+        "ok": true,
+        "videoId": "AllOhPBrRus",
+        "url": "https://youtube.com/shorts/AllOhPBrRus"
+      },
+      "zernio": {
+        "platform": "zernio",
+        "ok": true,
+        "postId": "6b0bb4758c69d4b5dd01cf47",
+        "data": {
+          "_id": "6b0bb4758c69d4b5dd01cf47",
+          "userId": "6ac0fee4b5fe160e5da5505e",
+          "workspaceId": "6b004d28db5770c0e800c3c3",
+          "title": "Sering merasa cemas dan gelisah tiba-tiba padahal tidak ada masalah besar? Sumbe",
+          "content": "Sering merasa cemas dan gelisah tiba-tiba padahal tidak ada masalah besar? Sumber masalahnya ada di perutmu!\n\nSecara mendalam: Sembilan puluh persen hormon serotonin pengendali rasa bahagia diproduksi oleh bakteri baik di dinding usus, bukan di otak. Saat mikrobioma ususmu meradang akibat makanan olahan, sinyal inflamasi dikirim lewat saraf vagus langsung ke pusat cemas otak.\n\n\ud83c\udf3f Renungan & Protokol Hari Ini:\nMulailah menambahkan satu sendok makanan fermentasi alami seperti tempe mentah atau kimchi ke piring makan siangmu.\n\n\ud83d\udcac Pernah ngerasa kalau habis makan makanan berminyak/manis suasana hatimu jadi gampang bad mood? \ud83d\udc47\n\nSimpan video ini biar nggak lupa, dan share ke orang tersayang yang butuh ketenangan raga & jiwa hari ini! \u2728\n\n#ditawellness #gentlewellness #penyejukhati #ketenanganbatin #muhasabah #gentlewellness #hidupsehatalami #polahidupsehat #sainskesehatan",
+          "mediaItems": [
+            {
+              "_id": "6b0bb4768c69d4b5dd01cf4c",
+              "url": "https://media.zernio.com/media/1795929204281_44808d25529d5e6d_dita_wellness_day_031_compressed.mp4",
+              "type": "video"
+            }
+          ],
+          "scheduledFor": "2026-11-29T05:13:25.405Z",
+          "timezone": "UTC",
+          "status": "publishing",
+          "tags": [],
+          "hashtags": [],
+          "mentions": [],
+          "visibility": "public",
+          "crosspostingEnabled": true,
+          "metadata": {
+            "usageCounted": true
+          },
+          "publishingClaimedAt": "2026-11-29T05:13:26.437Z",
+          "recycling": {
+            "enabled": false,
+            "gapFreq": "month",
+            "recycleCount": 0,
+            "contentVariations": [],
+            "contentVariationIndex": 0
+          },
+          "createdAt": "2026-11-29T05:13:26.374Z",
+          "updatedAt": "2026-11-29T05:13:28.517Z",
+          "platforms": [
+            {
+              "_id": "6b0bb4768c69d4b5dd01cf48",
+              "platform": "tiktok",
+              "accountId": {
+                "_id": "6ac101d7b7173e371b8e5d31",
+                "platform": "tiktok",
+                "username": "ditawellness",
+                "displayName": "ditawellness",
+                "profilePicture": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/861510685ce99bc54cb77c064296059e~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=7007dc5e&x-expires=1796014800&x-signature=7F1ndhyZq0pjHK%2Bv1iPrbYZo0BU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my3",
+                "isActive": true,
+                "profileId": "6ac0fee4b5fe160e5da55060"
+              },
+              "profileId": "6ac0fee4b5fe160e5da55060",
+              "customMedia": [],
+              "scheduledFor": "2026-11-29T05:13:25.405Z",
+              "platformSpecificData": {
+                "tiktokUploadTimeoutAt": "2026-11-29T05:13:28.501Z",
+                "tiktokBusinessPublishId": "v_pub_url~v2.7713456451645376532"
+              },
+              "status": "uploading",
+              "publishAttempts": 1,
+              "contentHash": "67cc13c34e3817d1ff175ebda750441d"
+            },
+            {
+              "_id": "6b0bb4768c69d4b5dd01cf49",
+              "platform": "instagram",
+              "accountId": {
+                "_id": "6ac0fff63c403551667bfd7d",
+                "platform": "instagram",
+                "username": "ditawellness",
+                "displayName": "Dita Gentle Wellness",
+                "profilePicture": null,
+                "isActive": true,
+                "profileId": "6ac0fee4b5fe160e5da55060"
+              },
+              "profileId": "6ac0fee4b5fe160e5da55060",
+              "customMedia": [],
+              "scheduledFor": "2026-11-29T05:13:25.405Z",
+              "status": "processing",
+              "publishAttempts": 1,
+              "contentHash": "6102f7de4c189390d34b1b170185a924"
+            }
+          ]
+        }
+      }
+    }
   }
 ]
