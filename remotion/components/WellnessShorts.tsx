@@ -2,7 +2,7 @@ import React from "react";
 import {
   AbsoluteFill,
   Audio,
-  Video,
+  OffthreadVideo,
   Sequence,
   staticFile,
   useCurrentFrame,
@@ -18,6 +18,12 @@ export interface WellnessSceneItem {
   videoSrc: string;
 }
 
+export interface TimedSubtitleCue {
+  start: number;
+  end: number;
+  text: string;
+}
+
 export interface WellnessShortsProps {
   channelName?: string;
   channelHandle?: string;
@@ -27,6 +33,7 @@ export interface WellnessShortsProps {
   script: string;
   audioFile?: string;
   bgmFile?: string;
+  timedSubtitles?: TimedSubtitleCue[];
   scenes?: WellnessSceneItem[];
 }
 
@@ -77,10 +84,9 @@ const WellnessSceneVisual: React.FC<{
           opacity,
         }}
       >
-        <Video
+        <OffthreadVideo
           src={staticFile(videoSrc)}
           muted
-          loop
           style={{
             width: "100%",
             height: "100%",
@@ -97,28 +103,50 @@ export const WellnessShorts: React.FC<WellnessShortsProps> = ({
   channelHandle = "@ditawellness",
   title = "Ritme Sirkadian: Jam Master Tubuh",
   hookHeadline,
-  hookCategory = "⚠️ PROTOKOL BIOLOGIS",
+  hookCategory = "GENTLE WELLNESS",
   script,
   audioFile = "voiceover_day_001.mp3",
   bgmFile = "bgm_wellness_ambient.mp3",
+  timedSubtitles = [],
   scenes = [],
 }) => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
 
+  const isEveningTopic = /tidur|malam|senja|insomnia|muhasabah|stres|relaksasi|kamar/i.test(`${title} ${hookHeadline || ""} ${script.slice(0, 120)}`);
+
   // Progress Bar
   const totalProgress = frame / durationInFrames;
 
-  // Subtitle synchronization
-  const lines = chunkWords(script);
-  const lineDuration = Math.max(1, Math.floor(durationInFrames / Math.max(lines.length, 1)));
-  const lineIndex = Math.min(lines.length - 1, Math.floor(frame / lineDuration));
-  const currentLine = lines[lineIndex] || "";
-  const progressInLine = (frame % lineDuration) / lineDuration;
+  // Subtitle synchronization (prefer WordBoundary timedSubtitles when available)
+  const currentSec = frame / fps;
+  let currentLine = "";
+  let lineDuration = Math.max(1, Math.floor(durationInFrames / 12));
+  let progressInLine = 0.5;
+  let localFrameInLine = frame % lineDuration;
+
+  if (timedSubtitles && timedSubtitles.length > 0) {
+    const activeIdx = timedSubtitles.findIndex((c) => currentSec >= c.start && currentSec <= c.end);
+    const fallbackIdx = timedSubtitles.findIndex((c) => currentSec < c.start);
+    const pickedIdx = activeIdx !== -1 ? activeIdx : (fallbackIdx > 0 ? fallbackIdx - 1 : timedSubtitles.length - 1);
+    const cue = timedSubtitles[pickedIdx];
+    currentLine = cue?.text || "";
+    const cueDurFrames = Math.max(1, Math.round(((cue?.end ?? 1) - (cue?.start ?? 0)) * fps));
+    lineDuration = cueDurFrames;
+    localFrameInLine = Math.max(0, frame - Math.round((cue?.start ?? 0) * fps));
+    progressInLine = Math.min(1, localFrameInLine / cueDurFrames);
+  } else {
+    const lines = chunkWords(script);
+    lineDuration = Math.max(1, Math.floor(durationInFrames / Math.max(lines.length, 1)));
+    const lineIndex = Math.min(lines.length - 1, Math.floor(frame / lineDuration));
+    currentLine = lines[lineIndex] || "";
+    localFrameInLine = frame % lineDuration;
+    progressInLine = localFrameInLine / lineDuration;
+  }
 
   // Kinetic subtitle spring animation
   const textScale = spring({
-    frame: frame % lineDuration,
+    frame: localFrameInLine,
     fps,
     config: { damping: 14, stiffness: 130 },
   });
@@ -251,7 +279,7 @@ export const WellnessShorts: React.FC<WellnessShortsProps> = ({
               color: "#e5ecd6",
             }}
           >
-            {channelName} • BIOHACKING
+            {channelName} • PENYEJUK HATI
           </span>
         </div>
       </div>
@@ -460,7 +488,7 @@ export const WellnessShorts: React.FC<WellnessShortsProps> = ({
               color: "#f5d77f",
             }}
           >
-            Simpan & Praktikkan Besok Pagi ✨
+            {isEveningTopic ? "Simpan & Praktikkan Malam Ini ✨" : "Simpan & Praktikkan Besok Pagi ✨"}
           </div>
         </AbsoluteFill>
       )}

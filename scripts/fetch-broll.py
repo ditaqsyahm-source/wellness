@@ -136,7 +136,7 @@ def derive_queries_for_day(day_num, packet):
             "gentle ocean waves shoreline clear",
             "morning sun rays through green leaves"
         ]
-    elif any(w in core_topic for w in ["tidur", "sleep", "insomnia", "nyenyak", "melatonin"]):
+    elif any(w in core_topic for w in ["sleep", "insomnia", "nyenyak", "melatonin", "jam tidur"]) or ("tidur" in core_topic and "bangun" not in core_topic):
         return [
             "dark cozy bedroom ambient soft light",
             "stretching bed night relaxed silhouette",
@@ -169,23 +169,38 @@ def derive_queries_for_day(day_num, packet):
     offset = (day_num * 3) % len(general_pool)
     return [general_pool[(offset + i) % len(general_pool)] for i in range(5)]
 
+def _pexels_json(url, headers):
+    import shutil
+    curl_bin = shutil.which("curl.exe") or shutil.which("curl")
+    if curl_bin:
+        cmd = [curl_bin, "-4", "-sS", "--max-time", "20"]
+        for k, v in headers.items():
+            cmd += ["-H", f"{k}: {v}"]
+        cmd.append(url)
+        res = subprocess.run(cmd, capture_output=True, text=True)
+        if res.returncode == 0 and res.stdout.strip():
+            return json.loads(res.stdout)
+    req = urllib.request.Request(url, headers=headers)
+    with urllib.request.urlopen(req, timeout=15) as resp:
+        return json.loads(resp.read().decode())
+
 def search_pexels_video(query, used_ids_set):
     if not PEXELS_KEY:
         print("[B-Roll] ERROR: PEXELS_API_KEY tidak ditemukan.")
         return None, None
 
-    url = (
-        f"https://api.pexels.com/videos/search?"
-        f"query={urllib.parse.quote(query)}&orientation=portrait&per_page=12"
-    )
-    req = urllib.request.Request(url, headers={
-        "Authorization": PEXELS_KEY,
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-    })
+    for page in [1, 2]:
+        url = (
+            f"https://api.pexels.com/videos/search?"
+            f"query={urllib.parse.quote(query)}&orientation=portrait&per_page=15&page={page}"
+        )
+        headers = {
+            "Authorization": PEXELS_KEY,
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+        }
 
-    try:
-        with urllib.request.urlopen(req, timeout=15) as resp:
-            data = json.loads(resp.read().decode())
+        try:
+            data = _pexels_json(url, headers)
             videos = data.get("videos", [])
             for v in videos:
                 vid_id = v.get("id")
@@ -204,8 +219,8 @@ def search_pexels_video(query, used_ids_set):
                     w, h = f.get("width", 0), f.get("height", 0)
                     if 0 < w < h and f.get("link"):
                         return vid_id, f.get("link")
-    except Exception as e:
-        print(f"[B-Roll] Search error for '{query}': {e}")
+        except Exception as e:
+            print(f"[B-Roll] Search error for '{query}' (page {page}): {e}")
     return None, None
 
 def fetch_broll_for_day(day_num):
@@ -257,10 +272,16 @@ def fetch_broll_for_day(day_num):
 
         print(f"  -> Downloading Scene {sc_num} (ID: {vid_id}) for '{query}'...")
         temp_dest = os.path.join(day_broll_dir, f"temp_{sc_num}.mp4")
-        
-        req = urllib.request.Request(link, headers={"User-Agent": "Mozilla/5.0"})
-        with urllib.request.urlopen(req, timeout=30) as resp, open(temp_dest, "wb") as f_out:
-            f_out.write(resp.read())
+        part_dest = temp_dest + ".part"
+        import shutil
+        curl_bin = shutil.which("curl.exe") or shutil.which("curl")
+        if curl_bin:
+            subprocess.run([curl_bin, "-4", "-sSL", "--connect-timeout", "20", "--max-time", "240", "--retry", "2", "-A", "Mozilla/5.0", "-o", part_dest, link], check=True)
+        else:
+            req = urllib.request.Request(link, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=180) as resp, open(part_dest, "wb") as f_out:
+                f_out.write(resp.read())
+        os.replace(part_dest, temp_dest)
 
         # Normalize with ffmpeg to 720x1280 @ 24fps libx264 with fixed keyframes & yuv420p
         cmd_norm = [

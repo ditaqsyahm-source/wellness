@@ -1,6 +1,6 @@
 import fs from "fs";
 import path from "path";
-import { execSync } from "child_process";
+import { execFileSync, execSync } from "child_process";
 import { bundle } from "@remotion/bundler";
 import { renderMedia, selectComposition } from "@remotion/renderer";
 
@@ -102,11 +102,20 @@ async function main() {
   const hookHeadline =
     packet.social_fleet_distribution_metadata?.title?.replace(/#\w+/g, "").trim() ||
     packet.scientific_research_dossier?.core_topic?.split("!")[0]?.trim() ||
-    "PERINGATAN SAINS BIOHACKING";
+    "RITME TUBUH ALAMI";
 
   const hookCategory =
     packet.metadata?.topic_pillar_name ||
     "GENTLE WELLNESS & PENYEJUK HATI";
+
+  let timedSubtitles: any[] = [];
+  const audioMetaPath = path.resolve("public/audio_meta.json");
+  if (fs.existsSync(audioMetaPath)) {
+    try {
+      const am = JSON.parse(fs.readFileSync(audioMetaPath, "utf-8"));
+      if (Array.isArray(am.timed_subtitles)) timedSubtitles = am.timed_subtitles;
+    } catch {}
+  }
 
   const inputProps = {
     channelName: "Dita Gentle Wellness",
@@ -116,13 +125,14 @@ async function main() {
     hookCategory,
     script,
     audioFile: audioRelPath,
+    timedSubtitles,
     scenes,
   };
 
   const totalDuration = exactAudioDuration > 0
     ? exactAudioDuration
     : (scenes.length > 0 ? scenes[scenes.length - 1].timeEnd : 55.0);
-  const durationInFrames = Math.round(totalDuration * 24) + 12; // +0.5s safety frames
+  const durationInFrames = Math.round(totalDuration * 24) + 4; // +0.16s safety frames (no dead air)
 
   console.log(`[Remotion + HyperFrames] Bundling composition entry...`);
   const bundleLocation = await bundle({
@@ -176,8 +186,17 @@ async function main() {
   });
 
   console.log(`\n[Remotion] Render complete -> ${outputPath}`);
+  const normPath = `${outputPath}.norm.mp4`;
+  execFileSync("ffmpeg", [
+    "-y", "-i", path.resolve(outputPath),
+    "-c:v", "copy",
+    "-af", "silenceremove=stop_periods=-1:stop_duration=0.6:stop_threshold=-45dB,loudnorm=I=-14:TP=-1.5:LRA=9",
+    "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "192k",
+    path.resolve(normPath),
+  ], { stdio: "pipe" });
+  fs.renameSync(path.resolve(normPath), path.resolve(outputPath));
   const stat = fs.statSync(outputPath);
-  console.log(`[Remotion] Final MP4 Size: ${(stat.size / (1024 * 1024)).toFixed(2)} MB`);
+  console.log(`[Remotion + Audio -14 LUFS] Final MP4 Size: ${(stat.size / (1024 * 1024)).toFixed(2)} MB`);
 }
 
 main().catch((err) => {

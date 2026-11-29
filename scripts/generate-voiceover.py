@@ -13,16 +13,53 @@ ENDPOINTS = [
     f"wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken={edge_tts.constants.TRUSTED_CLIENT_TOKEN}",
 ]
 
+def group_word_cues(words_timing, max_words=5):
+    cues = []
+    buf = []
+    for w in words_timing:
+        buf.append(w)
+        if len(buf) >= max_words or w["text"].endswith((".", "!", "?")):
+            cues.append({
+                "start": round(buf[0]["start"], 2),
+                "end": round(buf[-1]["end"], 2),
+                "text": " ".join(x["text"] for x in buf),
+            })
+            buf = []
+    if buf:
+        cues.append({
+            "start": round(buf[0]["start"], 2),
+            "end": round(buf[-1]["end"], 2),
+            "text": " ".join(x["text"] for x in buf),
+        })
+    return cues
+
 async def synthesize(text, voice, output_path):
+    raw_out = output_path + ".raw.mp3"
     for attempt in range(1, 5):
         target_url = ENDPOINTS[(attempt - 1) % len(ENDPOINTS)]
         edge_tts.constants.WSS_URL = target_url
         setattr(edge_tts.communicate, "WSS_URL", target_url)
         try:
-            communicate = edge_tts.Communicate(text, voice, rate="+10%")
-            await communicate.save(output_path)
-            if os.path.exists(output_path) and os.path.getsize(output_path) > 5000:
-                return True
+            communicate = edge_tts.Communicate(text, voice, rate="+6%", boundary="WordBoundary")
+            words_timing = []
+            with open(raw_out, "wb") as af:
+                async for chunk in communicate.stream():
+                    if chunk.get("type") == "audio" and "data" in chunk:
+                        af.write(chunk["data"])
+                    elif chunk.get("type") == "WordBoundary":
+                        st = chunk.get("offset", 0) / 10_000_000.0
+                        du = chunk.get("duration", 0) / 10_000_000.0
+                        txt = chunk.get("text", "").strip()
+                        if txt:
+                            words_timing.append({"start": st, "end": st + du, "text": txt})
+            if os.path.exists(raw_out) and os.path.getsize(raw_out) > 5000:
+                subprocess.run([
+                    "ffmpeg", "-y", "-i", raw_out,
+                    "-af", "silenceremove=stop_periods=-1:stop_duration=0.45:stop_threshold=-45dB",
+                    "-c:a", "libmp3lame", "-q:a", "2", output_path
+                ], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+                os.remove(raw_out)
+                return group_word_cues(words_timing, max_words=5)
         except Exception as e:
             print(f"⚠️ Synthesis attempt {attempt} failed via {target_url.split('?')[0]}: {e}")
             await asyncio.sleep(2.0 * attempt)
@@ -72,8 +109,8 @@ def main():
     else:
         voice = "id-ID-GadisNeural"
     print(f"[TTS] Synthesizing voiceover with {voice} ({len(script_text.split())} words)...")
-    asyncio.run(synthesize(script_text, voice, output_audio))
-    print(f"[TTS] Audio saved to {output_audio}")
+    timed_subtitles = asyncio.run(synthesize(script_text, voice, output_audio))
+    print(f"[TTS] Audio saved to {output_audio} ({len(timed_subtitles)} subtitle cues)")
 
     duration = get_audio_duration(output_audio)
     duration_frames = int(duration * 24)
@@ -83,7 +120,8 @@ def main():
         "duration_seconds": round(duration, 2),
         "duration_frames": duration_frames,
         "fps": 24,
-        "voice": voice
+        "voice": voice,
+        "timed_subtitles": timed_subtitles
     }
 
     # Save audio metadata for Remotion render
