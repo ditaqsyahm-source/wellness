@@ -3687,5 +3687,102 @@
         }
       }
     }
+  },
+  {
+    "day": 38,
+    "published_at": "2026-12-06T03:01:01.760582",
+    "video": "dita_wellness_day_038_compressed.mp4",
+    "results": {
+      "youtube": {
+        "platform": "youtube",
+        "ok": true,
+        "videoId": "SM23bqwauqM",
+        "url": "https://youtube.com/shorts/SM23bqwauqM"
+      },
+      "zernio": {
+        "platform": "zernio",
+        "ok": true,
+        "postId": "6b14cfeb6bb495e7bd9b29cd",
+        "data": {
+          "_id": "6b14cfeb6bb495e7bd9b29cd",
+          "userId": "6ac0fee4b5fe160e5da5505e",
+          "workspaceId": "6b004d28db5770c0e800c3c3",
+          "title": "Merasa aman minum soda diet karena label nol kalori? Pemanis buatan itu diam-dia",
+          "content": "Merasa aman minum soda diet karena label nol kalori? Pemanis buatan itu diam-diam merusak keseimbangan mentalmu!\n\nSecara mendalam: Pemanis buatan seperti sukralosa dan aspartam mengubah komposisi bakteri baik di usus besar menjadi bakteri pemicu radang. Kondisi disbiosis usus ini menurunkan sensitivitas insulin dan memicu fluktuasi suasana hati serta kecemasan tanpa sebab yang jelas.\n\n\ud83c\udf3f Renungan & Protokol Hari Ini:\nGanti minuman manis buatan dengan air dingin beraroma irisan lemon segar, daun mint, atau seduhan teh hijau tanpa gula.\n\n\ud83d\udcac Kamu masih sering minum minuman berlabel 'Zero Sugar' atau 'Diet'? Yuk jujur di kolom komentar! \ud83d\udc47\n\nSimpan video ini biar nggak lupa, dan share ke orang tersayang yang butuh ketenangan raga & jiwa hari ini! \u2728\n\n#ditawellness #gentlewellness #penyejukhati #ketenanganbatin #muhasabah #gentlewellness #hidupsehatalami #polahidupsehat #sainskesehatan",
+          "mediaItems": [
+            {
+              "_id": "6b14cfec6bb495e7bd9b29d4",
+              "url": "https://media.zernio.com/media/1796526057298_fdbce3a68c90eafc_dita_wellness_day_038_compressed.mp4",
+              "type": "video"
+            }
+          ],
+          "scheduledFor": "2026-12-06T03:00:59.207Z",
+          "timezone": "UTC",
+          "status": "publishing",
+          "tags": [],
+          "hashtags": [],
+          "mentions": [],
+          "visibility": "public",
+          "crosspostingEnabled": true,
+          "metadata": {
+            "usageCounted": true
+          },
+          "publishingClaimedAt": "2026-12-06T03:01:00.077Z",
+          "recycling": {
+            "enabled": false,
+            "gapFreq": "month",
+            "recycleCount": 0,
+            "contentVariations": [],
+            "contentVariationIndex": 0
+          },
+          "createdAt": "2026-12-06T03:01:00.017Z",
+          "updatedAt": "2026-12-06T03:01:01.562Z",
+          "platforms": [
+            {
+              "_id": "6b14cfec6bb495e7bd9b29d0",
+              "platform": "tiktok",
+              "accountId": {
+                "_id": "6ac101d7b7173e371b8e5d31",
+                "platform": "tiktok",
+                "username": "ditawellness",
+                "displayName": "ditawellness",
+                "profilePicture": "https://p19-common-sign.tiktokcdn.com/tos-alisg-avt-0068/861510685ce99bc54cb77c064296059e~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=2b978529&x-expires=1796623200&x-signature=IrNqIR70GRdugz7PCChqmNgE3PE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my",
+                "isActive": true,
+                "profileId": "6ac0fee4b5fe160e5da55060"
+              },
+              "profileId": "6ac0fee4b5fe160e5da55060",
+              "customMedia": [],
+              "scheduledFor": "2026-12-06T03:00:59.207Z",
+              "platformSpecificData": {
+                "tiktokUploadTimeoutAt": "2026-12-06T03:01:01.544Z",
+                "tiktokBusinessPublishId": "v_pub_url~v2.7716020634714654726"
+              },
+              "status": "uploading",
+              "publishAttempts": 1,
+              "contentHash": "6ca89daabcba90696e6ed82d87142f75"
+            },
+            {
+              "_id": "6b14cfec6bb495e7bd9b29d1",
+              "platform": "instagram",
+              "accountId": {
+                "_id": "6ac0fff63c403551667bfd7d",
+                "platform": "instagram",
+                "username": "ditawellness",
+                "displayName": "Dita Gentle Wellness",
+                "profilePicture": null,
+                "isActive": true,
+                "profileId": "6ac0fee4b5fe160e5da55060"
+              },
+              "profileId": "6ac0fee4b5fe160e5da55060",
+              "customMedia": [],
+              "scheduledFor": "2026-12-06T03:00:59.207Z",
+              "status": "processing",
+              "publishAttempts": 1,
+              "contentHash": "1450f160ad2c00e8e34cb20ea928d7b3"
+            }
+          ]
+        }
+      }
+    }
   }
 ]
