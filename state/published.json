@@ -4366,5 +4366,102 @@
         }
       }
     }
+  },
+  {
+    "day": 45,
+    "published_at": "2026-12-13T09:30:05.160017",
+    "video": "dita_wellness_day_045_compressed.mp4",
+    "results": {
+      "youtube": {
+        "platform": "youtube",
+        "ok": true,
+        "videoId": "m90Z1laCTyw",
+        "url": "https://youtube.com/shorts/m90Z1laCTyw"
+      },
+      "zernio": {
+        "platform": "zernio",
+        "ok": true,
+        "postId": "6b1e659734783b470bd04c71",
+        "data": {
+          "_id": "6b1e659734783b470bd04c71",
+          "userId": "6ac0fee4b5fe160e5da5505e",
+          "workspaceId": "6b004d28db5770c0e800c3c3",
+          "title": "Perut sering kembung, perih, atau begah setelah makan? Lapisan pelindung ususmu ",
+          "content": "Perut sering kembung, perih, atau begah setelah makan? Lapisan pelindung ususmu mungkin sedang mengalami luka mikro!\n\nSecara mendalam: Dinding usus manusia hanya setebal satu lapis sel epitel yang mudah merenggang akibat stres kronis dan pola makan buruk. Asam amino glutamin, prolin, dan kolagen dalam kaldu tulang bekerja merapatkan kembali celah antar sel epitel usus yang bocor.\n\n\ud83c\udf3f Renungan & Protokol Hari Ini:\nNikmati secangkir kaldu tulang hangat dengan sejumput garam mineral di pagi hari sebelum menyantap makanan padat.\n\n\ud83d\udcac Pernah coba minum bone broth hangat pas perut lagi begah atau perih? Rasanya nyaman banget di lambung! \ud83d\udc47\n\nSimpan video ini biar nggak lupa, dan share ke orang tersayang yang butuh ketenangan raga & jiwa hari ini! \u2728\n\n#ditawellness #gentlewellness #penyejukhati #ketenanganbatin #muhasabah #gentlewellness #hidupsehatalami #polahidupsehat #sainskesehatan",
+          "mediaItems": [
+            {
+              "_id": "6b1e659934783b470bd04c81",
+              "url": "https://media.zernio.com/media/1797154198004_1888cc19e1d4a689_dita_wellness_day_045_compressed.mp4",
+              "type": "video"
+            }
+          ],
+          "scheduledFor": "2026-12-13T09:29:59.970Z",
+          "timezone": "UTC",
+          "status": "publishing",
+          "tags": [],
+          "hashtags": [],
+          "mentions": [],
+          "visibility": "public",
+          "crosspostingEnabled": true,
+          "metadata": {
+            "usageCounted": true
+          },
+          "publishingClaimedAt": "2026-12-13T09:30:01.801Z",
+          "recycling": {
+            "enabled": false,
+            "gapFreq": "month",
+            "recycleCount": 0,
+            "contentVariations": [],
+            "contentVariationIndex": 0
+          },
+          "createdAt": "2026-12-13T09:30:01.650Z",
+          "updatedAt": "2026-12-13T09:30:04.946Z",
+          "platforms": [
+            {
+              "_id": "6b1e659934783b470bd04c7d",
+              "platform": "tiktok",
+              "accountId": {
+                "_id": "6ac101d7b7173e371b8e5d31",
+                "platform": "tiktok",
+                "username": "ditawellness",
+                "displayName": "ditawellness",
+                "profilePicture": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/861510685ce99bc54cb77c064296059e~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=c0a3e6b7&x-expires=1797310800&x-signature=k7UV6xbMCw8Giqf%2BcL9Ceg29%2BDI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my",
+                "isActive": true,
+                "profileId": "6ac0fee4b5fe160e5da55060"
+              },
+              "profileId": "6ac0fee4b5fe160e5da55060",
+              "customMedia": [],
+              "scheduledFor": "2026-12-13T09:29:59.970Z",
+              "platformSpecificData": {
+                "tiktokUploadTimeoutAt": "2026-12-13T09:30:04.943Z",
+                "tiktokBusinessPublishId": "v_pub_url~v2.7718718256135178261"
+              },
+              "status": "uploading",
+              "publishAttempts": 1,
+              "contentHash": "7278b544037e54e3e721e130134fc7e4"
+            },
+            {
+              "_id": "6b1e659934783b470bd04c7e",
+              "platform": "instagram",
+              "accountId": {
+                "_id": "6ac0fff63c403551667bfd7d",
+                "platform": "instagram",
+                "username": "ditawellness",
+                "displayName": "Dita Gentle Wellness",
+                "profilePicture": null,
+                "isActive": true,
+                "profileId": "6ac0fee4b5fe160e5da55060"
+              },
+              "profileId": "6ac0fee4b5fe160e5da55060",
+              "customMedia": [],
+              "scheduledFor": "2026-12-13T09:29:59.970Z",
+              "status": "processing",
+              "publishAttempts": 1,
+              "contentHash": "7dabd30955d57216bd4c9a04b7bb1272"
+            }
+          ]
+        }
+      }
+    }
   }
 ]
