@@ -4851,5 +4851,102 @@
         }
       }
     }
+  },
+  {
+    "day": 50,
+    "published_at": "2026-12-18T01:16:56.662940",
+    "video": "dita_wellness_day_050_compressed.mp4",
+    "results": {
+      "youtube": {
+        "platform": "youtube",
+        "ok": true,
+        "videoId": "nJhenVNbh_w",
+        "url": "https://youtube.com/shorts/nJhenVNbh_w"
+      },
+      "zernio": {
+        "platform": "zernio",
+        "ok": true,
+        "postId": "6b24898589ffb2e97f7f78d7",
+        "data": {
+          "_id": "6b24898589ffb2e97f7f78d7",
+          "userId": "6ac0fee4b5fe160e5da5505e",
+          "workspaceId": "6b004d28db5770c0e800c3c3",
+          "title": "Jantungmu berdebar kencang karena panik mendadak? Lakukan trik napas dua detik i",
+          "content": "Jantungmu berdebar kencang karena panik mendadak? Lakukan trik napas dua detik ini sekarang juga!\n\nSecara mendalam: Saat cemas, kantung udara kecil di paru-parumu (alveoli) mengempis dan memicu penumpukan gas karbon dioksida di darah. Dua tarikan napas cepat lewat hidung diikuti satu hembusan panjang lewat mulut membuka kembali alveoli dan menurunkan nadi seketika.\n\n\ud83c\udf3f Renungan & Protokol Hari Ini:\nTarik napas dalam, tarik sedikit lagi di ujung napas, lalu hembuskan perlahan lewat mulut. Ulangi tiga kali.\n\n\ud83d\udcac Coba tes dua kali tarik napas lalu hembuskan panjang sekarang. Terasa ada beban yang lepas di dada nggak? \ud83d\udc47\n\nSimpan video ini biar nggak lupa, dan share ke orang tersayang yang butuh ketenangan raga & jiwa hari ini! \u2728\n\n#ditawellness #gentlewellness #penyejukhati #ketenanganbatin #muhasabah #gentlewellness #hidupsehatalami #polahidupsehat #sainskesehatan",
+          "mediaItems": [
+            {
+              "_id": "6b24898689ffb2e97f7f78dd",
+              "url": "https://media.zernio.com/media/1797556612488_a76c276aacd12e92_dita_wellness_day_050_compressed.mp4",
+              "type": "video"
+            }
+          ],
+          "scheduledFor": "2026-12-18T01:16:53.921Z",
+          "timezone": "UTC",
+          "status": "publishing",
+          "tags": [],
+          "hashtags": [],
+          "mentions": [],
+          "visibility": "public",
+          "crosspostingEnabled": true,
+          "metadata": {
+            "usageCounted": true
+          },
+          "publishingClaimedAt": "2026-12-18T01:16:54.728Z",
+          "recycling": {
+            "enabled": false,
+            "gapFreq": "month",
+            "recycleCount": 0,
+            "contentVariations": [],
+            "contentVariationIndex": 0
+          },
+          "createdAt": "2026-12-18T01:16:54.664Z",
+          "updatedAt": "2026-12-18T01:16:56.434Z",
+          "platforms": [
+            {
+              "_id": "6b24898689ffb2e97f7f78d9",
+              "platform": "tiktok",
+              "accountId": {
+                "_id": "6ac101d7b7173e371b8e5d31",
+                "platform": "tiktok",
+                "username": "ditawellness",
+                "displayName": "ditawellness",
+                "profilePicture": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/861510685ce99bc54cb77c064296059e~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=f5a63791&x-expires=1797660000&x-signature=aJbVBSAF2wKEeXZsaSPHMoinC%2BY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my3",
+                "isActive": true,
+                "profileId": "6ac0fee4b5fe160e5da55060"
+              },
+              "profileId": "6ac0fee4b5fe160e5da55060",
+              "customMedia": [],
+              "scheduledFor": "2026-12-18T01:16:53.921Z",
+              "platformSpecificData": {
+                "tiktokUploadTimeoutAt": "2026-12-18T01:16:56.110Z",
+                "tiktokBusinessPublishId": "v_pub_url~v2.7720446519455860744"
+              },
+              "status": "uploading",
+              "publishAttempts": 1,
+              "contentHash": "71b6fe094624af0445cec8d81c4f479e"
+            },
+            {
+              "_id": "6b24898689ffb2e97f7f78da",
+              "platform": "instagram",
+              "accountId": {
+                "_id": "6ac0fff63c403551667bfd7d",
+                "platform": "instagram",
+                "username": "ditawellness",
+                "displayName": "Dita Gentle Wellness",
+                "profilePicture": null,
+                "isActive": true,
+                "profileId": "6ac0fee4b5fe160e5da55060"
+              },
+              "profileId": "6ac0fee4b5fe160e5da55060",
+              "customMedia": [],
+              "scheduledFor": "2026-12-18T01:16:53.921Z",
+              "status": "processing",
+              "publishAttempts": 1,
+              "contentHash": "14dda194616a300556415501d8ea5932"
+            }
+          ]
+        }
+      }
+    }
   }
 ]
