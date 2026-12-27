@@ -1,9 +1,10 @@
 {
-  "total_used": 315,
-  "last_updated": "2026-12-26T02:02:39.377033",
+  "total_used": 320,
+  "last_updated": "2026-12-27T01:11:44.333821",
   "used_ids": [
     7505920,
     39399433,
+    5801996,
     10348564,
     19095583,
     7505952,
@@ -11,8 +12,9 @@
     16998437,
     38957094,
     29616171,
-    5867581,
     39657533,
+    5867581,
+    9474119,
     32272459,
     7506000,
     36108372,
@@ -22,6 +24,7 @@
     15659127,
     9615483,
     40777856,
+    7141507,
     8802446,
     9193618,
     11903128,
@@ -76,6 +79,7 @@
     35621399,
     33344026,
     8507939,
+    6693423,
     7191089,
     7131714,
     36207172,
@@ -111,6 +115,7 @@
     8926011,
     8926013,
     6646602,
+    7144284,
     39334752,
     8233828,
     38470504,
@@ -2523,6 +2528,41 @@
       "video_id": 5258464,
       "query": "warm knit blanket reading book cozy",
       "downloaded_at": "2026-12-26T02:02:39.376784"
+    },
+    {
+      "day": 59,
+      "scene": "01",
+      "video_id": 7141507,
+      "query": "healthy fermented food kefir yogurt",
+      "downloaded_at": "2026-12-27T01:11:19.654267"
+    },
+    {
+      "day": 59,
+      "scene": "02",
+      "video_id": 5801996,
+      "query": "fresh green salad vegetable fiber",
+      "downloaded_at": "2026-12-27T01:11:22.465564"
+    },
+    {
+      "day": 59,
+      "scene": "03",
+      "video_id": 7144284,
+      "query": "herbal tea pouring cup steam",
+      "downloaded_at": "2026-12-27T01:11:37.060066"
+    },
+    {
+      "day": 59,
+      "scene": "04",
+      "video_id": 9474119,
+      "query": "drinking kombucha healthy glass",
+      "downloaded_at": "2026-12-27T01:11:39.903329"
+    },
+    {
+      "day": 59,
+      "scene": "05",
+      "video_id": 6693423,
+      "query": "clean aesthetic kitchen herbs botanical",
+      "downloaded_at": "2026-12-27T01:11:44.333584"
     }
   ]
 }
