@@ -1,19 +1,20 @@
 {
-  "total_used": 330,
-  "last_updated": "2026-12-29T04:08:25.363262",
+  "total_used": 335,
+  "last_updated": "2026-12-30T02:27:07.215079",
   "used_ids": [
     7505920,
     39399433,
     5801996,
     10348564,
+    31987734,
     19095583,
     7505952,
     29251617,
     16998437,
     38957094,
     29616171,
-    39657533,
     5867581,
+    39657533,
     9474119,
     32272459,
     7506000,
@@ -31,6 +32,7 @@
     4974746,
     27517087,
     4974754,
+    5976232,
     11485362,
     7936182,
     8085694,
@@ -49,6 +51,7 @@
     7199002,
     6658334,
     11487519,
+    11487518,
     36962593,
     3139888,
     40057138,
@@ -114,6 +117,7 @@
     32617268,
     8926011,
     8926013,
+    5747525,
     6646602,
     7144284,
     39334752,
@@ -125,6 +129,7 @@
     8295310,
     7598995,
     7316372,
+    36932502,
     6267799,
     9001890,
     9888679,
@@ -2643,6 +2648,41 @@
       "video_id": 30432877,
       "query": "stars night sky peaceful time lapse",
       "downloaded_at": "2026-12-29T04:08:25.362953"
+    },
+    {
+      "day": 62,
+      "scene": "01",
+      "video_id": 31987734,
+      "query": "candle amber glow dark window twilight",
+      "downloaded_at": "2026-12-30T02:26:43.963347"
+    },
+    {
+      "day": 62,
+      "scene": "02",
+      "video_id": 11487518,
+      "query": "rain on window pane cozy calm room",
+      "downloaded_at": "2026-12-30T02:26:52.490977"
+    },
+    {
+      "day": 62,
+      "scene": "03",
+      "video_id": 5976232,
+      "query": "hands holding warm ceramic tea cup steam",
+      "downloaded_at": "2026-12-30T02:26:55.955415"
+    },
+    {
+      "day": 62,
+      "scene": "04",
+      "video_id": 36932502,
+      "query": "person walking misty pine forest peaceful back view",
+      "downloaded_at": "2026-12-30T02:26:59.832825"
+    },
+    {
+      "day": 62,
+      "scene": "05",
+      "video_id": 5747525,
+      "query": "stars night sky peaceful time lapse",
+      "downloaded_at": "2026-12-30T02:27:07.214878"
     }
   ]
 }
