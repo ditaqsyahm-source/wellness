@@ -6112,5 +6112,102 @@
         }
       }
     }
+  },
+  {
+    "day": 63,
+    "published_at": "2026-12-31T02:12:24.962460",
+    "video": "dita_wellness_day_063_compressed.mp4",
+    "results": {
+      "youtube": {
+        "platform": "youtube",
+        "ok": true,
+        "videoId": "CD8XGOdf2gA",
+        "url": "https://youtube.com/shorts/CD8XGOdf2gA"
+      },
+      "zernio": {
+        "platform": "zernio",
+        "ok": true,
+        "postId": "6b35ba05f5af9334beb3365a",
+        "data": {
+          "_id": "6b35ba05f5af9334beb3365a",
+          "userId": "6ac0fee4b5fe160e5da5505e",
+          "workspaceId": "6b004d28db5770c0e800c3c3",
+          "title": "Kedamaian sejati bukanlah ketiadaan badai di sekelilingmu, melainkan ketenangan ",
+          "content": "Kedamaian sejati bukanlah ketiadaan badai di sekelilingmu, melainkan ketenangan di dalam hatimu saat badai sedang berkecamuk.\n\nSecara mendalam: Dunia ini memang tempat ujian dan kelelahan; mencari kesempurnaan di bumi adalah kesia-siaan yang hanya melahirkan luka batin. Saat kapal hidupmu diguncang ombak cobaan, jangkar terbaik adalah kepasrahan kalbu kepada Yang Maha Menguasai lautan.\n\n\ud83c\udf3f Renungan & Protokol Hari Ini:\nTarik napas panjang di malam Minggu ini. Apapun yang terjadi besok, yakinlah bahwa kamu tidak pernah berjalan sendirian.\n\n\ud83d\udcac Apa doa atau harapan terbesarmu untuk menyongsong pekan yang baru besok pagi? Tuliskan harapan baikmu di bawah! \ud83d\udc47\n\nSimpan video ini biar nggak lupa, dan share ke orang tersayang yang butuh ketenangan raga & jiwa hari ini! \u2728\n\n#ditawellness #gentlewellness #penyejukhati #ketenanganbatin #muhasabah #gentlewellness #hidupsehatalami #polahidupsehat #sainskesehatan",
+          "mediaItems": [
+            {
+              "_id": "6b35ba06f5af9334beb3365f",
+              "url": "https://media.zernio.com/media/1798683140567_659c1820060f3407_dita_wellness_day_063_compressed.mp4",
+              "type": "video"
+            }
+          ],
+          "scheduledFor": "2026-12-31T02:12:21.507Z",
+          "timezone": "UTC",
+          "status": "publishing",
+          "tags": [],
+          "hashtags": [],
+          "mentions": [],
+          "visibility": "public",
+          "crosspostingEnabled": true,
+          "metadata": {
+            "usageCounted": true
+          },
+          "publishingClaimedAt": "2026-12-31T02:12:22.333Z",
+          "recycling": {
+            "enabled": false,
+            "gapFreq": "month",
+            "recycleCount": 0,
+            "contentVariations": [],
+            "contentVariationIndex": 0
+          },
+          "createdAt": "2026-12-31T02:12:22.248Z",
+          "updatedAt": "2026-12-31T02:12:24.418Z",
+          "platforms": [
+            {
+              "_id": "6b35ba06f5af9334beb3365b",
+              "platform": "tiktok",
+              "accountId": {
+                "_id": "6ac101d7b7173e371b8e5d31",
+                "platform": "tiktok",
+                "username": "ditawellness",
+                "displayName": "ditawellness",
+                "profilePicture": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/861510685ce99bc54cb77c064296059e~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=d6b640c5&x-expires=1798779600&x-signature=UNH9xlikkA5gSydbVTt2Sz2mQPU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my",
+                "isActive": true,
+                "profileId": "6ac0fee4b5fe160e5da55060"
+              },
+              "profileId": "6ac0fee4b5fe160e5da55060",
+              "customMedia": [],
+              "scheduledFor": "2026-12-31T02:12:21.507Z",
+              "platformSpecificData": {
+                "tiktokUploadTimeoutAt": "2026-12-31T02:12:24.214Z",
+                "tiktokBusinessPublishId": "v_pub_url~v2.7725284923359397908"
+              },
+              "status": "uploading",
+              "publishAttempts": 1,
+              "contentHash": "15df8b6f4037d8e9537b878abaaaaf61"
+            },
+            {
+              "_id": "6b35ba06f5af9334beb3365c",
+              "platform": "instagram",
+              "accountId": {
+                "_id": "6ac0fff63c403551667bfd7d",
+                "platform": "instagram",
+                "username": "ditawellness",
+                "displayName": "Dita Gentle Wellness",
+                "profilePicture": null,
+                "isActive": true,
+                "profileId": "6ac0fee4b5fe160e5da55060"
+              },
+              "profileId": "6ac0fee4b5fe160e5da55060",
+              "customMedia": [],
+              "scheduledFor": "2026-12-31T02:12:21.507Z",
+              "status": "processing",
+              "publishAttempts": 1,
+              "contentHash": "e51f21c463670d25a6177cab941b9bdc"
+            }
+          ]
+        }
+      }
+    }
   }
 ]
