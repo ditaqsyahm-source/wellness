@@ -1,6 +1,6 @@
 {
-  "total_used": 340,
-  "last_updated": "2026-12-31T02:09:43.876170",
+  "total_used": 345,
+  "last_updated": "2027-01-01T02:27:51.605463",
   "used_ids": [
     7505920,
     39399433,
@@ -13,8 +13,9 @@
     16998437,
     38957094,
     29616171,
-    39657533,
+    31997995,
     5867581,
+    39657533,
     9474119,
     32272459,
     7506000,
@@ -114,6 +115,7 @@
     6943536,
     6943535,
     7123762,
+    40321843,
     32617268,
     8926011,
     8926013,
@@ -165,6 +167,7 @@
     20583513,
     30309470,
     30309471,
+    6446181,
     31560809,
     6753387,
     6753388,
@@ -316,8 +319,10 @@
     12064560,
     41207613,
     35604307,
+    1494867,
     7577435,
     34570076,
+    7505760,
     7597952,
     7597954,
     7597957,
@@ -2723,6 +2728,41 @@
       "video_id": 12640160,
       "query": "stars night sky peaceful time lapse",
       "downloaded_at": "2026-12-31T02:09:43.875814"
+    },
+    {
+      "day": 64,
+      "scene": "01",
+      "video_id": 40321843,
+      "query": "dark cozy bedroom ambient soft light",
+      "downloaded_at": "2027-01-01T02:27:32.199014"
+    },
+    {
+      "day": 64,
+      "scene": "02",
+      "video_id": 7505760,
+      "query": "stretching bed night relaxed silhouette",
+      "downloaded_at": "2027-01-01T02:27:35.453477"
+    },
+    {
+      "day": 64,
+      "scene": "03",
+      "video_id": 31997995,
+      "query": "pouring hot chamomile tea cup",
+      "downloaded_at": "2027-01-01T02:27:38.223468"
+    },
+    {
+      "day": 64,
+      "scene": "04",
+      "video_id": 1494867,
+      "query": "candle flame flickering dark serene",
+      "downloaded_at": "2027-01-01T02:27:48.313086"
+    },
+    {
+      "day": 64,
+      "scene": "05",
+      "video_id": 6446181,
+      "query": "peaceful sleep in cozy white bed",
+      "downloaded_at": "2027-01-01T02:27:51.605222"
     }
   ]
 }

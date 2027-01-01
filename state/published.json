@@ -6209,5 +6209,102 @@
         }
       }
     }
+  },
+  {
+    "day": 64,
+    "published_at": "2027-01-01T02:30:42.194979",
+    "video": "dita_wellness_day_064_compressed.mp4",
+    "results": {
+      "youtube": {
+        "platform": "youtube",
+        "ok": true,
+        "videoId": "IG62OoMMwmk",
+        "url": "https://youtube.com/shorts/IG62OoMMwmk"
+      },
+      "zernio": {
+        "platform": "zernio",
+        "ok": true,
+        "postId": "6b370fcfd6bdeed5bb882eab",
+        "data": {
+          "_id": "6b370fcfd6bdeed5bb882eab",
+          "userId": "6ac0fee4b5fe160e5da5505e",
+          "workspaceId": "6b004d28db5770c0e800c3c3",
+          "title": "Bangun tidur dengan tenggorokan kering dan kepala pening? Kamu mungkin tidur den",
+          "content": "Bangun tidur dengan tenggorokan kering dan kepala pening? Kamu mungkin tidur dengan mulut terbuka!\n\nSecara mendalam: Bernapas lewat mulut saat tidur menurunkan kadar oksigen darah hingga dua puluh persen dan memicu dengkuran kasar. Napas hidung memproduksi gas nitric oxide yang melebarkan pembuluh darah dan menyaring udara masuk secara steril.\n\n\ud83c\udf3f Renungan & Protokol Hari Ini:\nGunakan plester medis berpori mikro secara vertikal di bibir sebelum tidur untuk melatih pernapasan hidung sepanjang malam.\n\n\ud83d\udcac Siapa yang kalau bangun tidur tenggorokannya kering banget karena tidur mangap? Berani coba mouth tape? \ud83d\udc47\n\nSimpan video ini biar nggak lupa, dan share ke orang tersayang yang butuh ketenangan raga & jiwa hari ini! \u2728\n\n#ditawellness #gentlewellness #penyejukhati #ketenanganbatin #muhasabah #gentlewellness #hidupsehatalami #polahidupsehat #sainskesehatan",
+          "mediaItems": [
+            {
+              "_id": "6b370fcfd6bdeed5bb882eb0",
+              "url": "https://media.zernio.com/media/1798770638374_887e72c8a25abeb5_dita_wellness_day_064_compressed.mp4",
+              "type": "video"
+            }
+          ],
+          "scheduledFor": "2027-01-01T02:30:39.203Z",
+          "timezone": "UTC",
+          "status": "publishing",
+          "tags": [],
+          "hashtags": [],
+          "mentions": [],
+          "visibility": "public",
+          "crosspostingEnabled": true,
+          "metadata": {
+            "usageCounted": true
+          },
+          "publishingClaimedAt": "2027-01-01T02:30:39.913Z",
+          "recycling": {
+            "enabled": false,
+            "gapFreq": "month",
+            "recycleCount": 0,
+            "contentVariations": [],
+            "contentVariationIndex": 0
+          },
+          "createdAt": "2027-01-01T02:30:39.864Z",
+          "updatedAt": "2027-01-01T02:30:42.088Z",
+          "platforms": [
+            {
+              "_id": "6b370fcfd6bdeed5bb882eac",
+              "platform": "tiktok",
+              "accountId": {
+                "_id": "6ac101d7b7173e371b8e5d31",
+                "platform": "tiktok",
+                "username": "ditawellness",
+                "displayName": "ditawellness",
+                "profilePicture": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/861510685ce99bc54cb77c064296059e~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=8eb254f1&x-expires=1798869600&x-signature=y14X168UzrloK0d0HqPsyOBb16w%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my3",
+                "isActive": true,
+                "profileId": "6ac0fee4b5fe160e5da55060"
+              },
+              "profileId": "6ac0fee4b5fe160e5da55060",
+              "customMedia": [],
+              "scheduledFor": "2027-01-01T02:30:39.203Z",
+              "platformSpecificData": {
+                "tiktokUploadTimeoutAt": "2027-01-01T02:30:42.085Z",
+                "tiktokBusinessPublishId": "v_pub_url~v2.7725660951890085909"
+              },
+              "status": "uploading",
+              "publishAttempts": 1,
+              "contentHash": "b91000e5b848f077100a53dce1c55985"
+            },
+            {
+              "_id": "6b370fcfd6bdeed5bb882ead",
+              "platform": "instagram",
+              "accountId": {
+                "_id": "6ac0fff63c403551667bfd7d",
+                "platform": "instagram",
+                "username": "ditawellness",
+                "displayName": "Dita Gentle Wellness",
+                "profilePicture": null,
+                "isActive": true,
+                "profileId": "6ac0fee4b5fe160e5da55060"
+              },
+              "profileId": "6ac0fee4b5fe160e5da55060",
+              "customMedia": [],
+              "scheduledFor": "2027-01-01T02:30:39.203Z",
+              "status": "processing",
+              "publishAttempts": 1,
+              "contentHash": "15628cc85d4431a466fafc6ceb7e80a3"
+            }
+          ]
+        }
+      }
+    }
   }
 ]
